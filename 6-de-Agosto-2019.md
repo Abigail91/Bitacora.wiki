@@ -6,4 +6,4 @@ El profesor nos expuso como se iba a repartir la evaluacion del curso:
 * Proyectos, 3 25%, 20% y 15%
 * Portafolio 5%
 
- Se nos explico como se debera trabajar la bitacora y en que consiste.
+ Se nos explico como se debera trabajar la bitacora y en que consiste.Además realizamos un juego para recordar conceptos del curso anterior.
