@@ -1,1 +1,1 @@
-Welcome to the Bitacora wiki!
+La presente wiki es una bitácora que resume los temas vistos en el curso Algoritmos y estructuras de Datos II, impartido por el profesor Diego Noguera, en el Tecnológico de Costa Rica, segundo semestre del año 2019.
