@@ -12,7 +12,7 @@ Calidad en el software
 
 Busca la calidad en el proceso de producción, para procurar que el producto final sea lo esperado, y cumpla con ciertos estandares.
 
-####QC
+#### QC
 Evalua la calidad de un producto acabado para saber si cumple con lo establecido.
 
 #### Testing
