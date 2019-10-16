@@ -182,13 +182,13 @@ Tiene parametros del file system
 
 #### I-Nodos
 
-Almacena la meta data de cada archivo.
-Asocia cada archivo con una estructura de datos en la cual se almacenan  los atributos y la dirección del disco donde se encuentra.
-12 punteros a bloques de datos.
-El puntero número 13 es un puntero indirecto,contiene un puntero que apunta a un bloque de data.
-14 es un doble puntero indirecto.
-15 es un triple puntero indirecto.
-La principal ventaja es que el i-nodo solo necesita estar en memoria cuando el archivo correspondiente esta abierto.
+* Almacena la meta data de cada archivo.
+* Asocia cada archivo con una estructura de datos en la cual se almacenan  los atributos y la dirección del disco donde se encuentra.
+* 12 punteros a bloques de datos.
+* El puntero número 13 es un puntero indirecto,contiene un puntero que apunta a un bloque de data.
+* 14 es un doble puntero indirecto.
+* 15 es un triple puntero indirecto.
+* La principal ventaja es que el i-nodo solo necesita estar en memoria cuando el archivo correspondiente esta abierto.
 
 
 #### Asignación contigua.
