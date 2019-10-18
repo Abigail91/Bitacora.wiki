@@ -201,4 +201,39 @@ Tiene parametros del file system
 * Mantiene los bloques del programa almacenados en una estructura como la de las listas enlazadas.
 * Su principal problema es que se pierde el acceso aleatorio.
 
+## Jueves 17
+
+***
+
+Compresión
+
+***
+Disminuye la cantidad de recursos para guardar o transmitir archivos.
+Proceso de reducir el tamaño de un archivo de datos.
+
+* Compresión con perdida.
+La información original se pierde, no se puede regenerar a partir de los datos comprimidos.
+Los algoritmos con perdida, permiten aproximaciones no exactas de la información original.
+Con un buen diseño de estos algoritmos se vuelve casi imperceptible la degradación de la información.
+Es más utilizada en datos multimedia.
+
+* Compresión sin perdida.
+Estos algoritmos permiten que la data original pueda ser recuperada a partir de la data comprimida.
+
+  1. Huffman Code
+Es el componente que más prevalece en la actualidad.
+Asigna codigos binarios, lo más cortos posibles a aquellos simbolos que más se repiten en la data.
+A los simbolos que menos aparecen, se les asignan cadenas binarias más largas.
+El primer paso es para los datos que se quieren comprimir, hacer estadisticas de la cantidad de veces que aparecen.
+Se agrupan en orden en una lista de acuerdo a la probabilidad de que estos aparezcan en la data.
+Construye un árbol binario.
+Si la lista contiene solo un nodo se acaba.
+Si no se eligen los 2 nodos con la menor probabilidad de que aparezcan.
+Con estos dos nodos se crea un nuevo nodo, sumando la cantidad de apariciones de ambos nodos.
+Agrego el nuevo nodo a la lista enlazada, reemplazando los dos anteriores. 
+Asigna 0 y 1.
+0 a la izquierda.
+1 a la derecha.
+Para la descompresión cada vez que llega a un nodo hoja verifica el codigo y lo pasa al simbolo correspondiente.
+
 
